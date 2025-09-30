@@ -1,0 +1,139 @@
+.container {
+  height: 100vh;
+  display: flex;
+  margin-top: 50px;
+  align-items: center;
+  justify-content: center;
+  background:linear-gradient(135deg, #2c3e50, #4b0082);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 1rem;
+  width: 30%;
+  margin-top: 50px;
+  color: #fff;
+  text-align: center;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  transition: all 0.4s ease;
+  height: max-content !important;
+}
+
+.title {
+  font-size: 1.8rem;
+  margin-bottom: 0.3rem;
+}
+
+.subtitle {
+  font-size: 0.95rem;
+  opacity: 0.8;
+  margin-bottom: 1.5rem;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+}
+
+.input {
+  margin: 8px 0;
+  padding: 12px 15px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  background: white;
+  color: black;
+  font-size: 0.95rem;
+  transition: background 0.3s ease;
+}
+
+.input:focus {
+  background: white;
+}
+
+.mainBtn {
+  margin-top: 15px;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1rem;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color:white;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.mainBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+.orText {
+  margin: 20px 0;
+  font-size: 0.85rem;
+  opacity: 0.8;
+}
+
+.socialBtns {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+.socialBtn {
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: background 0.3s ease, transform 0.2s;
+}
+
+.socialBtn img {
+  pointer-events: none;
+}
+
+.socialBtn:hover {
+  transform: translateY(-2px);
+}
+
+.google {
+  background: #fff;
+  color: #444;
+}
+
+.facebook {
+  background: #1877f2;
+  color: #fff;
+}
+
+.switchText {
+  font-size: 0.9rem;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.switchText .link {
+  font-weight: bold;
+  color: #ffda79;
+  text-decoration: underline;
+}
+
+@media screen and (max-width:1000px) {
+  .card{
+    margin-top: 0;
+    width: 80%;
+  }
+  
+}

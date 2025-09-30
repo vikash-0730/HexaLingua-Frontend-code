@@ -1,0 +1,149 @@
+.settingsContainer {
+  max-width: 900px;
+  width: 90%;
+  margin: 40px auto;
+  padding: 40px;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+  overflow-y: scroll;
+  color: var( --color-text-default);
+
+  scrollbar-width: none;
+  -ms-overflow-style: none; 
+}
+
+.settingsContainer::-webkit-scrollbar {
+  display: none; 
+}
+
+
+.title {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.section {
+  margin-bottom: 25px;
+}
+
+.sectionTitle {
+  font-weight: bold;
+  opacity: 0.7;
+  margin-bottom: 12px;
+  font-size: 1rem;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 18px;
+  border-radius: 14px;
+  margin-bottom: 10px;
+  background: rgba(255, 255, 255, 0.05);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.dark .item {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.item:hover {
+  background: rgba(0, 123, 255, 0.1);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+}
+
+.item input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: inherit;
+  font-size: 0.95rem;
+}
+
+.icon {
+  margin-right: 14px;
+  flex-shrink: 0;
+  color: #007bff;
+}
+
+.rightText {
+  opacity: 0.8;
+  font-size: 0.85rem;
+  margin-left: 10px;
+}
+
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 45px;
+  height: 22px;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  border-radius: 22px;
+  transition: 0.4s;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 18px;
+  width: 18px;
+  left: 2px;
+  bottom: 2px;
+  background-color: white;
+  border-radius: 50%;
+  transition: 0.4s;
+}
+
+input:checked + .slider {
+  background-color: #007bff;
+}
+
+input:checked + .slider:before {
+  transform: translateX(23px);
+}
+
+.active {
+  background: rgba(0, 123, 255, 0.15);
+  font-weight: bold;
+}
+
+
+@media (max-width: 1000px) {
+  .settingsContainer{
+    width: 80%;
+  }
+  .item {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 12px 15px;
+  }
+
+  .rightText {
+    margin-left: 0;
+    margin-top: 5px;
+  }
+
+  .icon {
+    margin-bottom: 5px;
+  }
+}

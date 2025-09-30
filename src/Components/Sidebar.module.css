@@ -1,0 +1,163 @@
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  border-right: 1px solid var(--color-text-default);
+  z-index: 3;
+  background-color: var(--color-bg-primary);
+  transition: all 0.3s ease;
+}
+
+.left_nav {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px 0;
+  background-color: var(--color-bg-primary); 
+}
+
+.left_nav img {
+  width: 6rem;
+  height: 5rem;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.left_nav img:hover {
+  transform: scale(1.05);
+}
+
+.open {
+  width: 250px;
+  transition: 0.3s;
+}
+
+.close {
+  width: 60px;
+  transition: 0.3s;
+}
+
+.searchContainer {
+  display: flex;
+  align-items: center;
+  padding: 0.3rem 0.5rem;
+  border-radius: 0.5rem;
+  margin: 0.5rem 0;
+  cursor: pointer;
+}
+
+.searchContainer .icon {
+  margin-right: 0.5rem;
+  color: var(--color-text-default);
+}
+
+.searchInput {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: var(--color-text-default);
+  font-size: 0.95rem;
+}
+
+.searchInput::placeholder {
+  color: var(--color-text-default);
+  opacity: 0.6;
+}
+
+
+
+.btns {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 10px;
+}
+
+.chats {
+  border-top: 1px solid #ddd;
+  width: 100%;
+  padding-top: 10px;
+  margin-bottom: 10px;
+  color: var(--color-border-black);
+  font-weight: bold;
+  font-size: 0.95rem;
+}
+
+.sidebar_btn {
+  margin: 5px 0;
+  text-decoration: none;
+  font-size: 1.05rem;
+  border-radius: 8px;
+  color: var(--color-text-default);
+  border: none;
+  display: flex;
+  align-items: center;
+  background: transparent;
+  padding: 10px 12px;
+  transition: all 0.2s ease;
+}
+
+.sidebar_btn .icon {
+  margin-right: 10px;
+  color: var(--color-break-line);
+}
+
+.sidebar_btn:hover {
+  font-weight: 500;
+  color: white;
+  text-decoration: none;
+  background-color: #00bfa5; 
+}
+
+.chat_list {
+  margin: 5px 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.active {
+  background-color: #00bfa5;
+  color: white !important;
+  font-weight: bold;
+}
+
+.no_chat{
+  color: var(--color-text-default);
+}
+
+@media screen and (max-width: 1000px) {
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+  }
+
+  .close {
+    margin-left: -80px;
+  }
+
+  .left_nav img {
+    width: 5.5rem;
+    height: 4.5rem;
+    margin-left: 150px !important;
+  }
+  .open img {
+    width: 5.5rem;
+    height: 4.5rem;
+    margin-left: 0px !important;
+  }
+
+  .open {
+    width: 200px !important;
+  }
+}
+
+  
+
+ 

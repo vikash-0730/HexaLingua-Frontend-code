@@ -1,0 +1,98 @@
+.home {
+  display: flex;
+  flex-direction: column;
+  height: 100vh !important;
+  padding: 10px;
+  width: 100%;
+}
+
+.upper {
+  font-size: 3rem;
+  text-align: center;
+  height: 70%;
+  margin-top: 80px;
+}
+
+.upper .logo_name {
+  background: linear-gradient(
+    to right,
+    rgb(222, 107, 107),
+    rgb(3, 56, 109),
+    yellow,
+    green,
+    blue,
+    indigo,
+    violet
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 4rem;
+  font-weight: bold;
+}
+
+.upper .para {
+  font-size: 1rem;
+  margin: 0;
+  color: var(--color-text-title2);
+}
+.home_footer {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.home_logo {
+  display: inline-block;
+  vertical-align: middle;
+  height: 40%;
+  margin: 10px 0 0 0;
+}
+
+.user_input {
+  max-width: 80% !important;
+  min-height: 20px;
+  border-radius: 5px;
+  width: 60%;
+  background-color: var(--color-bg-gradient-start);
+  padding: 8px;
+  color: var(--color-text-default);
+  font-size: 1rem;
+  resize: none;
+}
+
+.mic_btn,
+.send_btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  margin: 7px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.mic_btn:hover,
+.send_btn:hover {
+  background-color: #0056b3;
+}
+
+@media (max-width: 1000px) {
+  .upper {
+    margin-top: 20px !important;
+  }
+  .home_footer {
+    margin-top: 30%;
+  }
+
+  .home_logo{
+    margin-top: 5rem;
+  }
+}
